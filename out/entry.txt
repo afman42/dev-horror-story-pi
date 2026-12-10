@@ -1,1 +1,0 @@
-The new hire asked why the cron job was named do_not_delete, and the whole team went quiet because nobody remembered writing it, yet it had run every night for nine years.
